@@ -1,0 +1,25 @@
+# Credentials — never commit
+sharepoint_config.json
+corporate_ca.pem
+
+# Generated reports
+reports/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
